@@ -89,4 +89,4 @@ Out of scope on purpose:
 
 ## License
 
-MIT, as declared in `Cargo.toml`. The repository has no `LICENSE` file yet.
+MIT. See [LICENSE](LICENSE).
